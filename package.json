@@ -1,6 +1,6 @@
 {
   "name": "my_hello",
-  "version": "0.0.20261222144653",
+  "version": "0.0.20261223143822",
   "exports": {
     "node": {
       "import": "./node.mjs",
